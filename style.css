@@ -32,8 +32,8 @@ p {
     padding: 1.5rem 0 clamp(2rem, 5vw, 4rem);
 }
 
+
 .poster {
-    width: 100%;
     grid-area: 1 / 2;
     justify-self: end;
     width: min(100%, 27rem);
@@ -72,4 +72,24 @@ h1 {
     background: #dce2bc;
     color: #202719;
     border-left: 3px solid #8b9c64;
+}
+
+
+@media (max-width: 44rem) {
+    .hero-layout {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        min-height: auto;
+    }
+
+    .hero-note {
+        grid-area: 2 / 1;
+        transform: none;
+    }
+
+    .poster {
+        grid-area: 3 / 1;
+        justify-self: center;
+        width: min(100%, 16rem);
+    }
 }
