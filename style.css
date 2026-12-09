@@ -69,6 +69,10 @@ p {
     filter: brightness(1.08);
 }
 
+.movie-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
 .hero-copy {
     grid-area: 1 / 1;
     align-self: start;
@@ -151,7 +155,8 @@ h2 {
     aspect-ratio: 2 / 3;
     object-fit: contain;
     background: #0a0c09;
-    border: 2px solid #434d36
+    border: 2px solid #434d36;
+    transition: border-color .2s;
 }
 
 .movie h3 {
@@ -163,6 +168,16 @@ h2 {
 .movie p {
     margin: 0;
     color: #b7c2a7;
+}
+
+.movie:hover img {
+    border-color: #b7c2a7;
+}
+
+@media (max-width: 60rem) {
+    .movie-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
 }
 
 @media (max-width: 44rem) {
@@ -181,5 +196,14 @@ h2 {
         grid-area: 3 / 1;
         justify-self: center;
         width: min(100%, 16rem);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .movie img {
+        transition: none;
+    }
+    html {
+        scroll-behavior: auto;
     }
 }
