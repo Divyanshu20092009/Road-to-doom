@@ -81,7 +81,7 @@ p {
 .hero-note {
     grid-area: 1 / 1;
     align-self:center;
-    transform: translateY(100px);
+    transform: translateY(20px);
 }
 
 h1 {
@@ -111,7 +111,7 @@ h1 {
     color: #f2f0e5;
     border: 1px solid #858d78 ;
     border-radius: 10px;
-    margin-top: 1rem;
+    margin-top: 3rem;
 }
 
 .button:hover {
